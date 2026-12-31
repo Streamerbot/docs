@@ -2,6 +2,11 @@
 title: Upcoming Ad
 description: Trigger for an upcoming Twitch Ad Run
 version: 0.2.3
+parameters:
+  - name: Minutes
+    type: Toggle
+    description: |
+      Choose at how many minutes before the ad the trigger runs, from `1` to `5`. All are on by default
 variables:
   - name: minutes
     type: number
@@ -24,5 +29,5 @@ commonVariables:
 ---
 
 ::tip
-This trigger runs at 1 minute intervals starting at 5 minutes until the upcoming ad
+By default, this trigger runs at 1 minute intervals starting at 5 minutes until the upcoming ad
 ::
