@@ -10,7 +10,7 @@ variables:
     type: boolean
     description: If the selected Meld Studio connection is connected
     value: True
-  - name: meldSutdio.isStreaming
+  - name: meldStudio.isStreaming
     type: boolean
     description: If the selected Meld Studio connection is streaming
     value: True

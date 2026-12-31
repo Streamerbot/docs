@@ -5,7 +5,7 @@ version: 0.2.5
 parameters:
   - name: Connection
     import: meld-studio/connection
-  - name: Scene
+  - name: Scene Name
     import: meld-studio/scene
 variables:
   - name: meldStudio.id

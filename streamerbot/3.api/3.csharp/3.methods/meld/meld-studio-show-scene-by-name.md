@@ -5,7 +5,7 @@ description: Shows the selected Meld Studio Scene by name
 parameters:
   - name: sceneName
     type: string
-    default: '"Gaming"'
+    value: '"Gaming"'
     description: Enter the Scene Name
   - name: connectionIdx
     type: number

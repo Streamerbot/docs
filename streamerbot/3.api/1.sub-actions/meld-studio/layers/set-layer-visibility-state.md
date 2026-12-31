@@ -21,7 +21,7 @@ parameters:
       - value: Toggle
         description: Toggle the visibility state between visible and hidden
 variables: []
-csharpmethods:
+csharpMethods:
   - MeldStudioShowLayerByName
   - MeldStudioHideLayerByName
 ---
