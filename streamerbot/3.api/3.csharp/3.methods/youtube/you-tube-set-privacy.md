@@ -9,5 +9,6 @@ parameters:
     description: Enter either `public`, `private`, or `unlisted`
   - name: broadcastId
     value: '"U-4CGMhr2O0"'
-    description: Requires specifiying which broadcast to update
+    description: The ID of the broadcast. Leave empty to use the latest monitored broadcast
+    default: null
 ---
