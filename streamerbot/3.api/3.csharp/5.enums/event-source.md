@@ -56,12 +56,14 @@ public class CPHInline
 | EventSource.HypeRate              | [No description provied]{.text-muted .text-xs} |
 | EventSource.Inputs                | [No description provied]{.text-muted .text-xs} |
 | EventSource.Invalid               | [No description provied]{.text-muted .text-xs} |
+| EventSource.JoystickTv            | [No description provied]{.text-muted .text-xs} |
 | EventSource.Kick                  | [No description provied]{.text-muted .text-xs} |
 | EventSource.Kofi                  | [No description provied]{.text-muted .text-xs} |
 | EventSource.MeldStudio            | [No description provied]{.text-muted .text-xs} |
 | EventSource.Midi                  | [No description provied]{.text-muted .text-xs} |
 | EventSource.Misc                  | [No description provied]{.text-muted .text-xs} |
 | EventSource.Obs                   | [No description provied]{.text-muted .text-xs} |
+| EventSource.Obsbot                | [No description provied]{.text-muted .text-xs} |
 | EventSource.Pallygg               | [No description provied]{.text-muted .text-xs} |
 | EventSource.Patreon               | [No description provied]{.text-muted .text-xs} |
 | EventSource.Pulsoid               | [No description provied]{.text-muted .text-xs} |
