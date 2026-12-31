@@ -1,6 +1,9 @@
 ---
 title: Super Chat
 description: Trigger for YouTube Super Chat events
+parameters:
+  - name: Range
+    import: common/range
 variables:
   - name: messageId
     type: string
