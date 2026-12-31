@@ -6,14 +6,16 @@ parameters:
     type: Select
     default: String
     description: |
-      Select a source type for the new game value
+      Select a source type for the new category
 
-      - `String`: Select this option to manually enter the game title or load it from a variable
-      - `Specific Game`: Select this option to select a game from a dropdown
-  - name: Title
-    type: Text | Select
-    description: |
-      Select the new game category or enter the new game category by name
+      - `String`: Select this option to manually enter the category name or load it from a variable
+      - `Selected Category`: Select this option to pick a category from the list on Kick
+  - name: Category Name
+    type: Text
+    description: The name of the new category. Used when `Source` is `String`
+  - name: Specific Category
+    type: Select
+    description: The new category. Used when `Source` is `Selected Category`
 variables:
   - name: category.success
     type: bool

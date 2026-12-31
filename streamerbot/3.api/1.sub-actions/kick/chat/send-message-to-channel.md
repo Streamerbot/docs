@@ -9,16 +9,15 @@ parameters:
       Enter the message contents
   - name: Send using bot account
     type: Toggle
-    default: Unchecked
-    description: |
-      - [x] Send the reply using your **Kick Bot** account
-      - [ ] Send the reply using your **Kick Broadcaster** account
+    default: true
+    description: Send the message from your Kick bot account. When disabled, your broadcaster account is used
   - name: Fallback to Broadcaster
     type: Toggle
-    default: Unchecked
+    default: true
     description: |
-      - [x] If `Send using Bot account` is **checked**, it will attempt to send reply as Kick Bot account and, if unable, then send as Kick Broadcaster.
-      - [ ] If `Send using Bot account` is **unchecked**, it will attempt to send reply as Kick Bot account and, if unable, then do **nothing** (i.e. the Kick Bot account is not logged in.
+      Use your broadcaster account when the bot account is not available
+
+      When disabled, nothing is sent if the bot account is not available. Only used when `Send using bot account` is enabled
 variables: []
 csharpMethods:
   - SendKickMessage

@@ -28,5 +28,9 @@ variables:
     type: bool
     description: indicator whether the untimeout has been successful or not
     value: True/False
+  - name: unbanResult
+    type: boolean
+    description: Set to `False` when the user could not be found
+    value: False
 csharpMethods: []
 ---

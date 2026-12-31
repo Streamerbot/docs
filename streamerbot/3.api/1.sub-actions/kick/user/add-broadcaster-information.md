@@ -22,6 +22,21 @@ variables:
     description: Link to the 300x300px PNG version of the broadcaster's Kick profile image
     type: string
     value: https://files.kick.com/images/user/11088894/profile_image/conversion/4495b495-4753-455c-9434-7debf0b82ba3-fullsize.webp
+  - name: broadcasterChannel.title
+    type: string
+    description: The title of your stream
+    value: My stream title
+  - name: broadcasterChannel.categoryId
+    type: number
+    description: The ID of your category
+    value: 15
+  - name: broadcasterChannel.categoryName
+    type: string
+    description: The name of your category
+    value: Just Chatting
+  - name: broadcasterChannel.categoryThumbnail
+    type: string
+    description: URL of the thumbnail of your category
 csharpMethods:
   - KickGetBroadcaster
 ---
