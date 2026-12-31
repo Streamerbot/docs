@@ -1,7 +1,7 @@
 title: Joystick.tv Triggers
-icon: mdi:gamepad-variant
+icon: IconJoystickTv
 aside.level: 3
 category.title: Joystick.tv Triggers
-category.icon: mdi:gamepad-variant
+category.icon: IconJoystickTv
 navigation.title: Joystick.tv
 navigation.description: React to Joystick.tv events with Streamer.bot
