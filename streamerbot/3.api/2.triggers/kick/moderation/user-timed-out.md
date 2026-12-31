@@ -1,6 +1,9 @@
 ---
 title: User Timed Out
 description: Trigger for when a Kick User is Timed Out
+parameters:
+  - name: Range
+    import: common/range
 variables:
   - name: createdAt
     type: DateTime

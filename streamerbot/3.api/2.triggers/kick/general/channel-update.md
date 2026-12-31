@@ -1,6 +1,14 @@
 ---
 title: Channel Update
 description: Trigger for a Kick Channel Update
+parameters:
+  - name: Game Only
+    type: Toggle
+    description: Turn this on if you only want this to trigger when the game changes
+  - name: Game
+    type: Select
+    required: false
+    description: Select a game if you only want this to trigger when the stream changes to this game
 variables:
   - name: categoryUpdated
     type: bool
@@ -28,7 +36,7 @@ variables:
     type: string
     description: URL to the image for the old category
     value: https://files.kick.com/images/subcategories/5787/banner/conversion/153f16f9-6a5a-4449-b7c2-0a8e14f18092-banner.webp
-  - name: statusUpdated
+  - name: statusUpdate
     type: bool
     description: Whether or not the stream title was updated
     value: True
@@ -45,13 +53,3 @@ commonVariables:
 
 ## Details
 This triggers when the title or the description changes on your stream.
-
-## Parameters
-::field-group
-  ::field{name="Game Only" type=Checkbox}
-    Check this field if you only want this to trigger when the game changes
-  ::
-  ::field{name=Game type=Select}
-    Select a game if you only want this to trigger when the stream changes to this game
-  ::
-::
