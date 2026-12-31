@@ -17,9 +17,6 @@ variables:
   - name: gifterUserId
     type: string
     description: The id of the user who gave the gifted membership
-  - name: gifterUserType
-    type: string
-    description: The type of user who gave the gifted membership
   - name: gifterProfileUrl
     type: string
     description: The profile image of the user who gave the gifted membership
