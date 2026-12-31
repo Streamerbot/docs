@@ -5,10 +5,10 @@ description: Send a reply to a specific Kick chat message
 version: 1.0.0
 parameters:
   - name: message
-    default: '"Hello, world!"'
+    value: '"Hello, world!"'
     description: Enter the message contents
   - name: replyId
-    default: 'args["messageId"]'
+    value: 'args["messageId"]'
     description: Enter the unique ID of the message to reply to
   - name: useBot
     default: true
