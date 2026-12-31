@@ -3,19 +3,19 @@ title: Ban User
 description: Ban a YouTube user
 parameters:
   - name: Broadcast
-    type: select
+    type: Select
+    required: true
+    default: All
     description: |
-      What broacast to apply the ban to.
+      Select which broadcast to apply the ban to
 
-      * `All` will aply to all broadcasts
-      * `Latest` will apply to the latest broadcast monitored
-      * `Variable` uses the fixed `broadcast.id` variable to select the broadcast
+      - `All`: every monitored broadcast
+      - `Latest`: the latest monitored broadcast
+      - `From Variable`: the broadcast in the `broadcast.id` variable
+  - name: User Id
+    type: Text
     required: true
-    value: All
-  - name: User Login
-    type: string
-    required: true
-    description: Can be a user name or a variable like `%userName%`
+    description: The user's ID, or a variable such as `%userId%`. A user name does not work
 variables:
   - name: bannedUser
     type: string
@@ -29,7 +29,7 @@ variables:
   - name: bannedUserType
     type: string
     description: Platform of the banned user
-    value: twitch
+    value: youtube
   - name: banResult
     type: boolean
     description: Indicator whether the ban was successful or not
