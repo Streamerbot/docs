@@ -14,16 +14,12 @@ To do this you need to make sure you have streamer.bot listening to you on the c
 
 ### Pre-requirement
 First open streamer.bot and then navigate the following tabs `Voice Control` then in the second row of tabs click `Settings` in this take provide you have a support speech recognition package installed it should be usable.
-You will want the bot to start listening to you when you start the bot up so go ahead and enable the "Auto Start Listen" by checking the box just like the image below. Also in this tab on the bottom is the "Audio Input Device"
+You will want the bot to start listening to you when you start the bot up so go ahead and enable the "Auto Start Listen" by checking the box. Also in this tab on the bottom is the "Audio Input Device"
 when you have done this be sure the bot is listening by click the **Start Listening** button. click Save button at the top.
-
-![vc-setting-tab.png](/voice-control/vc-setting-tab.png)
 
 ### Setting up your voice command
 
-First make sure that streamer.bot is open and then navigate through the following tabs `Voice Control` then in the second row of tabs click `Commands` in this tab is where we set up the voice commands so in the white space right click here and click `Add` a new dialog box will appear like the one below.
-
-![vc-add-dialog.png](/voice-control/vc-add-dialog.png =400x)
+First make sure that streamer.bot is open and then navigate through the following tabs `Voice Control` then in the second row of tabs click `Commands` in this tab is where we set up the voice commands so in the white space right click here and click `Add` a new dialog box will appear.
 
 In this dialog you can see the following option and input fields we need to configure so starting with the top input field
 

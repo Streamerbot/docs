@@ -9,12 +9,8 @@ dateCreated: 2022-07-08T20:25:22.954Z
 ---
 
 ## Overview
-![sb-vc-state.png](/voice-control/sb-vc-state.png)
-
 To do this navigate to the Actions tab, next you can either create a new action or use an existing one.
-Next in the Sub-Action's pane you will need to add this sub action so to do this we right-click in the Sub-Action pane next navigate the menus through the following `Add Sub-Action` the down the second menu to `Voice Control` the click on the `Set Voice Control Command State` action. Once selected a dialog box will appear like the one below.
-
-![set-vc-state.png](/voice-control/set-vc-state.png =400x)
+Next in the Sub-Action's pane you will need to add this sub action so to do this we right-click in the Sub-Action pane next navigate the menus through the following `Add Sub-Action` the down the second menu to `Voice Control` the click on the `Set Voice Control Command State` action. Once selected a dialog box will appear.
 
 This dialog box has 2 drop-down menu's boxes one name **Command** and the second named **State**.
 

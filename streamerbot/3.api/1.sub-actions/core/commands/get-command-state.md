@@ -10,8 +10,6 @@ variables:
 
 You could use this to check if a command is enabled or disabled. This value is stored in the Boolean variable `commandState` and can be `True` or `False`.
 
-![get_command_state_dialog_box.png](/get-command-state/get_command_state_dialog_box.png =400x)
-
 ## Parameters
 ::field-group
   ::field{name=Command type=Dropdown}
