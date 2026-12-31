@@ -2,6 +2,9 @@
 title: Jewels Gifted
 description: Trigger for a when jewels have been spent to send a gift to the broadcaster
 version: 1.0.5
+parameters:
+  - name: Range
+    import: common/range
 variables:
   - name: publishedAt
     type: DateTime
@@ -17,7 +20,7 @@ variables:
     value: Thumbs up
   - name: gift.url
     type: string
-    descripton: The URL of the gift asset
+    description: The URL of the gift asset
     value: 'https://www.gstatic.com/youtube/img/pdg/gift/assets/keep_it_up.png'
   - name: gift.durationInSeconds
     type: string

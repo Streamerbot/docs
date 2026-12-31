@@ -4,34 +4,34 @@ description: Timeout a YouTube user
 version: 0.2.4
 parameters:
   - name: Broadcast
-    type: select
+    type: Select
+    required: true
+    default: All
     description: |
-      What broacast to apply the ban to.
+      Select which broadcast to apply the timeout to
 
-      * `All` will aply to all broadcasts
-      * `Latest` will apply to the latest broadcast monitored
-      * `Variable` uses the fixed `broadcast.id` variable to select the broadcast
+      - `All`: every monitored broadcast
+      - `Latest`: the latest monitored broadcast
+      - `From Variable`: the broadcast in the `broadcast.id` variable
+  - name: User Id
+    type: Text
     required: true
-    value: All
-  - name: User Login
-    type: string
+    description: The user's ID, or a variable such as `%userId%`. A user name does not work
+  - name: Duration
+    type: Text
     required: true
-    description: Can be a user name or a variable like `%userName%`
-  - name: duration
-    type: int
-    required: true
-    description: The legnth, in seconds of the timeout
+    description: The length of the timeout, in seconds. Supports `%variables%`
 variables:
-  - name: bannedUser
+  - name: timedOutUser
     type: string
     description: Display name of the timedout user
-  - name: bannedUserName
+  - name: timedOutUserName
     type: string
     description: Login name of the timedout user
-  - name: bannedUserId
+  - name: timedOutUserId
     type: string
     description: ID of the timedout user
-  - name: bannedUserType
+  - name: timedOutUserType
     type: string
     description: Platform of the timedout user
     value: youtube

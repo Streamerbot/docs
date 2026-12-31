@@ -11,24 +11,22 @@ variables:
   - name: poll.options.count
     type: int
     description: The number of available options
-  - name: poll.option0.text
+  - name: poll.option#.text
     type: string
-    description: The first poll option listed
-  - name: poll.option0.votes
+    description: The text of the poll option at the given index, starting at `0`
+  - name: poll.option#.votes
     type: int
-    description: The number of votes cast for the first option
-  - name: poll.option1.text
-    type: string
-    description: The second poll option listed
-  - name: poll.option1.votes
-    type: int
-    description: The number of votes cast for the second option
+    description: The number of votes cast for this option
   - name: poll.winningOption.text
     type: string
     description: The option that received the most votes OR if there is a tie, the first listed option that tied
   - name: poll.winningOption.votes
     type: int
     description: The number of votes cast for the winning option
+  - name: publishedAt
+    type: DateTime
+    description: When the poll was posted
+    value: 8/4/2023 10:56:06 AM
 commonVariables:
   - YouTubeUser
   - YouTubeBroadcast
@@ -36,5 +34,5 @@ commonVariables:
 ---
 
 ::note
-  **If you have more than two options they will appear as poll.option2.text, poll.option2.votes, poll.option3.text, poll.option3.votes, and so on**
+  A poll has two to four options, so the variables are `poll.option0.text`, `poll.option0.votes`, `poll.option1.text`, `poll.option1.votes` and so on.
 ::

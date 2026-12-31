@@ -12,4 +12,5 @@ variables:
 commonVariables:
   - YouTubeBroadcast
   - YouTubeBroadcaster
+  - YouTubeUser
 ---
