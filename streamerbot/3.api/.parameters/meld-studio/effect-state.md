@@ -4,10 +4,10 @@ type: Select
 required: true
 description: Select which state you want to set
 options:
-  - value: Visible
-    description: Sets the effect state on your scene to Visible
-  - value: Hidden
-    description: Sets the effect state on your scene to Hidden
+  - value: Enabled
+    description: Turns the effect on
+  - value: Disabled
+    description: Turns the effect off
   - value: Toggle
-    description: Toggles the effect state on your scene between Visible and Hidden
+    description: Turns the effect on if it is off, and off if it is on
 ---
