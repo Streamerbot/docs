@@ -27,6 +27,14 @@ Navigate to **Integrations > DonorDrive** in Streamer.bot
 
 :wip
 
+::tip
+Donors can hide the amount of a donation, and registration fees also arrive as donations. Check `donorAmountHidden` and `isRegFee` in your action to handle these
+::
+
+::note
+Starting with Streamer.bot `1.1.0`, the `created` variable is in UTC, and [Incentive](/api/triggers/integrations/donordrive/incentive) triggers also work for teams
+::
+
 ## Usage
 
 :read-more{to="/api/triggers/integrations/donordrive"}
