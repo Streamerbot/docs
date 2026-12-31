@@ -1,12 +1,12 @@
 ---
-title: Set Power State
-description: Set the power state of the selected device in Elgato Control Center
+title: Set Brightness
+description: Set the brightness of the selected device in Elgato Control Center
 version: 1.1.0
 parameters:
   - name: Device
     type: Select
     required: true
-    description: Device to set the power state for
+    description: Device to set the brightness for
   - name: Brightness
     type: number
     required: true

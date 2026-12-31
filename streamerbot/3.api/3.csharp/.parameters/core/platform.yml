@@ -6,4 +6,5 @@ description: |
   - `Platform.Twitch`
   - `Platform.YouTube`
   - `Platform.Kick`
+  - `Platform.JoystickTv`
 value: Platform.Twitch

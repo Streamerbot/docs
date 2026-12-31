@@ -82,6 +82,7 @@ commonVariables:
   - YouTubeBroadcaster
   - KickUser
   - KickBroadcaster
+  - TwitchFragments
 ---
 
 ::read-more{to=/guide/commands}

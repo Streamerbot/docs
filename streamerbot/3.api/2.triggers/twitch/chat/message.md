@@ -6,4 +6,5 @@ commonVariables:
   - TwitchChat
   - TwitchBroadcaster
   - TwitchUser
+  - TwitchFragments
 ---

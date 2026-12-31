@@ -6,6 +6,10 @@ variables:
     type: bool
     description: indicator whether the user's message was the first message **ever** in the channel
     value: True
+  - name: firstMessageTimestamp
+    type: DateTime
+    description: When the user sent their first message
+    value: 12/1/2026 8:00:00 PM
 commonVariables:
   - KickBroadcaster
   - KickUser

@@ -15,14 +15,16 @@ public enum Platform
 {
     Twitch,
     YouTube,
-    Kick
+    Kick,
+    JoystickTv
 }
 ```
 
 ## Values
 
-| Name               | Description                |
-| ------------------ | -------------------------- |
-| `Platform.Twitch`  | Twitch streaming platform  |
-| `Platform.YouTube` | YouTube streaming platform |
-| `Platform.Kick`    | Kick streaming platform    |
+| Name                  | Description                    |
+| --------------------- | ------------------------------ |
+| `Platform.Twitch`     | Twitch streaming platform      |
+| `Platform.YouTube`    | YouTube streaming platform     |
+| `Platform.Kick`       | Kick streaming platform        |
+| `Platform.JoystickTv` | Joystick.tv streaming platform |

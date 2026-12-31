@@ -12,3 +12,7 @@ variables: []
 csharpMethods:
   - TwitchRunCommercial
 ---
+
+::note
+Starting with Streamer.bot `1.1.0`, an ad only runs if the last one was at least 8 minutes ago
+::

@@ -8,10 +8,7 @@ parameters:
     required: true
     description: Audio input device you want to affect
   - name: Gain
-    type: number
+    type: Text
     required: true
-    description: |
-      Gain
-      Range: `0` to `1` db
-    default: Enabled
+    description: Gain in dB. The allowed range depends on the input device. Supports `%variables%`
 ---

@@ -36,6 +36,16 @@ Enter the port of the Speaker.bot WebSocket server.
 <br><br>
 This is should match the configuration at `Settings > WebSocket Server` in Speaker.bot
 :::
+
+:::field{name="Endpoint" type=Text default="/"}
+Enter the endpoint of the Speaker.bot WebSocket server
+:::
+
+:::field{name="Password" type=Text}
+Enter the password of the Speaker.bot WebSocket server, if it has one
+<br><br>
+This requires Streamer.bot `1.1.0` and Speaker.bot `1.0` or later
+:::
 ::
 
 ## Usage

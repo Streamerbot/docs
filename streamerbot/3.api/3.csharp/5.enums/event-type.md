@@ -239,6 +239,30 @@ public class CPHInline
 | `EventType.ElgatoWaveLinkOutputSwitched`                | [No description provided]{.text-muted .text-xs} |
 | `EventType.ElgatoWaveLinkOutputVolumeChanged`           | [No description provided]{.text-muted .text-xs} |
 | `EventType.ElgatoWaveLinkSelectedOutputChanged`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3ChannelEffectsChanged`       | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3ChannelMuteChanged`          | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3ChannelsChanged`             | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3ChannelUpdated`              | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3ChannelVolumeChanged`        | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3Connected`                   | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3CreateProfileRequested`      | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3Disconnected`                | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3FocusedAppChanged`           | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3InputDevicesChanged`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3InputDeviceUpdated`          | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3InputDspEffectsChanged`      | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3InputGainChanged`            | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3LevelMeterUpdated`           | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3MainOutputDeviceChanged`     | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3MixesChanged`                | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3MixUpdated`                  | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3OutputDeviceUpdated`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3OutputMixChanged`            | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3RemoteMixersChanged`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3SoundCategoriesChanged`      | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3SoundsChanged`               | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3SoundStarted`                | [No description provided]{.text-muted .text-xs} |
+| `EventType.ElgatoWaveLinkV3SoundStopped`                | [No description provided]{.text-muted .text-xs} |
 
 | Value                                               | Description                                     |
 | --------------------------------------------------- | ----------------------------------------------- |
@@ -327,6 +351,38 @@ public class CPHInline
 | `EventType.InputKeyPress`         | [No description provided]{.text-muted .text-xs} |
 | `EventType.InputMouseClick`       | [No description provided]{.text-muted .text-xs} |
 
+### Joystick.tv
+
+| Value                                          | Description                                     |
+| ---------------------------------------------- | ----------------------------------------------- |
+| `EventType.JoystickTvBroadcasterAuthenticated` | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvChatMessage`              | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvConnected`                | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvDisconnected`             | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvDropIn`                   | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvFirstWords`               | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvFollow`                   | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvFollowerCountUpdate`      | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvGiftedSubscriptions`      | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvMilestoneCompleted`       | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvPresentViewers`           | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvResubscription`           | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvStreamEnding`             | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvStreamStarted`            | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvSubathonEnded`            | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvSubathonExtended`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvSubathonStarted`          | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvSubscriberCountUpdate`    | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvSubscription`             | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvTipGoalIncreased`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvTipGoalMet`               | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvTipMenuItemTipped`        | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvTipped`                   | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvUserEnteredStream`        | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvUserLeftStream`           | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvViewerCountUpdate`        | [No description provided]{.text-muted .text-xs} |
+| `EventType.JoystickTvWheelSpinClaimed`         | [No description provided]{.text-muted .text-xs} |
+
 ### Kick
 
 | Value                                       | Description                                     |
@@ -407,6 +463,16 @@ public class CPHInline
 | `EventType.ObsStreamingStopped` | [No description provided]{.text-muted .text-xs} |
 | `EventType.ObsVendorEvent`      | [No description provided]{.text-muted .text-xs} |
 
+### OBSBOT
+
+| Value                                     | Description                                     |
+| ----------------------------------------- | ----------------------------------------------- |
+| `EventType.ObsbotConnected`               | [No description provided]{.text-muted .text-xs} |
+| `EventType.ObsbotDeviceConnected`         | [No description provided]{.text-muted .text-xs} |
+| `EventType.ObsbotDeviceDisconnected`      | [No description provided]{.text-muted .text-xs} |
+| `EventType.ObsbotDeviceSleepStateChanged` | [No description provided]{.text-muted .text-xs} |
+| `EventType.ObsbotDisconnected`            | [No description provided]{.text-muted .text-xs} |
+
 ### Pally.gg
 
 | Value                           | Description                                     |
@@ -469,10 +535,11 @@ public class CPHInline
 
 ### Speech
 
-| Value                           | Description                                     |
-| ------------------------------- | ----------------------------------------------- |
-| `EventType.SpeechToTextCommand` | [No description provided]{.text-muted .text-xs} |
-| `EventType.SpeechToTextLog`     | [No description provided]{.text-muted .text-xs} | [No description provided]{.text-muted .text-xs} |
+| Value                             | Description                                     |
+| --------------------------------- | ----------------------------------------------- |
+| `EventType.SpeechToTextCommand`   | [No description provided]{.text-muted .text-xs} |
+| `EventType.SpeechToTextDictation` | [No description provided]{.text-muted .text-xs} |
+| `EventType.SpeechToTextLog`       | [No description provided]{.text-muted .text-xs} |
 
 ### StreamElements
 

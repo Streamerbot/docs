@@ -13,6 +13,10 @@ variables:
     type: boolean
     description: Is the donor anonymous?
     value: True
+  - name: created
+    type: DateTime
+    description: When the donation was made, in UTC. Older versions than `1.1.0` did not use true UTC
+    value: 12/1/2026 8:00:00 PM
   - name: recipientName
     type: string
     description: The broadcaster's name used in the DonorDrive
@@ -37,6 +41,10 @@ variables:
   - name: profileTeamName
     type: string
     description: The name of the profile's team
+  - name: profileTeamParticipants
+    type: number
+    description: Number of participants in the team. Only set when `isTeam` is `True`
+    value: 12
   - name: eventName
     type: string
     description: The name of the event
@@ -51,6 +59,14 @@ variables:
     type: number
     description: The total amount of money that has been raised
     value: 100
+  - name: donorAmountHidden
+    type: boolean
+    description: Did the donor hide the amount? `donorAmount` is `0` when hidden
+    value: False
+  - name: isRegFee
+    type: boolean
+    description: Is this donation a registration fee?
+    value: False
 ---
 
 :wip

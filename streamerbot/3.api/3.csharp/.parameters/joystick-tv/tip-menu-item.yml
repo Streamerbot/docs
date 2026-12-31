@@ -1,0 +1,3 @@
+name: tipMenuItem
+description: The title or ID of the tip menu item
+value: '"Hydrate"'

@@ -22,6 +22,14 @@ variables:
     type: string
     description: JSON Format that separates each emote, providing name, start/end index, and imageURL
     value: '[{"name":":chillwdog:","startIndex":6,"endIndex":16,"imageUrl":"https://yt3.ggpht.com/Ir9mDxzUi0mbqyYdJ3N9Lq7bN5Xdt0Q7fEYFngN3GYAcJT_tccH1as1PKmInnpt2cbWOam4=w24-h24-c-k-nd"},{"name":":chillwcat:","startIndex":52,"endIndex":62,"imageUrl":"https://yt3.ggpht.com/y03dFcPc1B7CO20zgQYzhcRPka5Bhs6iSg57MaxJdhaLidFvvXBLf_i4_SHG7zJ_2VpBMNs=w24-h24-c-k-nd"}]'
+  - name: firstMessage
+    type: bool
+    description: Is this the first message **ever** from the user, as seen by Streamer.bot?
+    value: False
+  - name: firstMessageTimestamp
+    type: DateTime
+    description: When the user sent their first message
+    value: 12/1/2026 8:00:00 PM
 commonVariables:
   - YouTubeUser
   - YouTubeBroadcaster

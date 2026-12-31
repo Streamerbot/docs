@@ -24,6 +24,14 @@ variables:
   - name: input#Escaped
     type: string
     description: "Each word from `rawInput`, escaped. `input0Escaped`, `input1Escaped`, and so on..."
+  - name: firstMessage
+    type: bool
+    description: Is this the first message **ever** from the user, as seen by Streamer.bot?
+    value: False
+  - name: firstMessageTimestamp
+    type: DateTime
+    description: When the user sent their first message
+    value: 12/1/2026 8:00:00 PM
 commonVariables:
   - YouTubeUser
   - YouTubeBroadcast
