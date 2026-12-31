@@ -18,6 +18,10 @@ variables:
     type: string
     description: Streaming service of this user
     value: youtube
+  - name: userGroups
+    type: string
+    description: Comma-delimited list of groups the user is in
+    value: Awesome Streamers,Discord Peeps,Top Contributors
   - name: isSubscribed
     type: bool
     description: Has the user been a member at any time, including the present?

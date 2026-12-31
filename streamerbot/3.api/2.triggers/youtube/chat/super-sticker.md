@@ -1,6 +1,9 @@
 ---
 title: Super Sticker
 description: Trigger for YouTube Super Sticker events
+parameters:
+  - name: Range
+    import: common/range
 variables:
   - name: messageId
     type: string
