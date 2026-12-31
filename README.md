@@ -40,6 +40,21 @@ This content is a work in progress
 ::
 ```
 
+### Actions
+
+Show the triggers and sub-actions of an example, with a button to copy its import code:
+
+```
+::streamerbot-action{name="Twitch - Welcome new chatters"}
+::
+```
+
+1. Create the action in Streamer.bot, and export it to a file. The name you enter in the export window has to be unique, and so does the name of the action: Streamer.bot adds `(Copy)` to an imported action if its name is already used
+2. Save the file as `.sb` in an `.imports` folder next to the page
+3. Use the name from the export window as the `name`. If the export has several actions, select one with `action="Name of the action"`
+
+Name the trigger and sub-actions in the text as well, as search and the `Copy page` button do not include the contents of the component.
+
 ## Frontmatter
 
 Some docs will be automatically built out from YAML frontmatter
