@@ -10,7 +10,7 @@ parameters:
 variables:
   - name: waveLinkChannelId
     type: string
-    description: Identifier of the channel ID
+    description: Identifier of the channel
     value: PCM_OUT_00_V_00_SD1
   - name: waveLinkChannelName
     type: string
@@ -23,49 +23,51 @@ variables:
   - name: waveLinkChannelMuted
     type: bool
     description: Indicates if the channel is muted
-    value: false
+    value: False
   - name: waveLinkChannelLevel
     type: number
     description: Current volume level of the channel
     value: 1
   - name: waveLinkChannelEffectsCount
     type: number
-    description: Current number of effects applied to the channel
-    value: 0
+    description: Number of effects applied to the channel
+    value: 1
+  - name: waveLinkChannelEffect.#.id
+    type: string
+    description: Identifier of the effect at the given index, starting at `0`
+  - name: waveLinkChannelEffect.#.name
+    type: string
+    description: Name of the effect at the given index, starting at `0`
+  - name: waveLinkChannelEffect.#.isEnabled
+    type: bool
+    description: Indicates if the effect at the given index is enabled, starting at `0`
+    value: True
   - name: waveLinkChannelMixesCount
     type: number
-    description: Current number of mixes the channel is part of
+    description: Number of mixes the channel is part of
     value: 2
-  - name: waveLinkChannelMix.0.id
+  - name: waveLinkChannelMix.#.id
     type: string
-    description: ID of the first mix the channel is part of
+    description: Identifier of the mix at the given index, starting at `0`
     value: PCM_IN_01_V_00_SD1
-  - name: waveLinkChannelMix.0.name
+  - name: waveLinkChannelMix.#.name
     type: string
-    description: Name of the first mix the channel is part of
-    value: Testing Name Mix
-  - name: waveLinkChannelMix.0.level
-    type: number
-    description: Volume level of the first mix the channel is part of
-    value: 1
-  - name: waveLinkChannelMix.0.muted
-    type: bool
-    description: Indicates if the first mix the channel is part of is muted
-    value: false
-  - name: waveLinkChannelMix.1.id
-    type: string
-    description: ID of the second mix the channel is part of
-    value: PCM_IN_01_V_02_SD2
-  - name: waveLinkChannelMix.1.name
-    type: string
-    description: Name of the second mix the channel is part of
+    description: Name of the mix at the given index, starting at `0`
     value: Stream Mix
-  - name: waveLinkChannelMix.1.level
+  - name: waveLinkChannelMix.#.level
     type: number
-    description: Volume level of the second mix the channel is part of
+    description: Volume level of the channel in the mix at the given index, starting at `0`
     value: 1
-  - name: waveLinkChannelMix.1.muted
+  - name: waveLinkChannelMix.#.muted
     type: bool
-    description: Indicates if the second mix the channel is part of is muted
-    value: false
+    description: Indicates if the channel is muted in the mix at the given index, starting at `0`
+    value: False
+  - name: waveLinkChannelMix<MixName>Level
+    type: number
+    description: Volume level of the channel in the named mix. Spaces are removed from the name, such as `waveLinkChannelMixStreamMixLevel`
+    value: 1
+  - name: waveLinkChannelMix<MixName>Muted
+    type: bool
+    description: Indicates if the channel is muted in the named mix. Spaces are removed from the name, such as `waveLinkChannelMixStreamMixMuted`
+    value: False
 ---
