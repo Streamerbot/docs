@@ -19,20 +19,35 @@ variables:
     value: 1
   - name: badge
     type: List
-    description: A C# accessible list of badges used in the chat message
+    description: The badges the user has, where `#` is the index, starting at `0`. Only the numbered variables below can be read
     children:
       - name: badge.#.id
         type: string
-        description: Plain text name of the badge
+        description: Identifier of the badge
         value: broadcaster
       - name: badge.#.name
         type: string
-        description: Unique identifier for the badge
+        description: Name of the badge
         value: Broadcaster
       - name: badge.#.info
         type: string
-        description: URL of the badge image
-        value: https://files.kick.com/badges/broadcaster
+        description: Additional information about the badge
+  - name: color
+    type: string
+    description: Hex value of the user's chat color
+    value: '#e5e5e5'
+  - name: colorR
+    type: number
+    description: The red in RGB of the user's chat color
+    value: 229
+  - name: colorG
+    type: number
+    description: The green in RGB of the user's chat color
+    value: 229
+  - name: colorB
+    type: number
+    description: The blue in RGB of the user's chat color
+    value: 229
 commonVariables:
   - KickBroadcaster
   - KickUser

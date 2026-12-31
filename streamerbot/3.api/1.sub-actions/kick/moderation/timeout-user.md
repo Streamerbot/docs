@@ -9,7 +9,7 @@ parameters:
   - name: Duration
     type: Int
     required: true
-    description: Timeout duration in seconds. `0` is a permanent ban.
+    description: Timeout duration in minutes. `0` is a permanent ban.
 variables:
   - name: timedOutUser
     type: string

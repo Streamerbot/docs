@@ -36,16 +36,19 @@ variables:
     value: 3
   - name: emotes
     type: List
-    description: A C# accessible list of emotes used in the chat message
+    description: The emotes in the chat message, where `#` is the index, starting at `0`. Only the numbered variables below can be read
     children:
       - name: emotes.#.text
         type: string
-        description: Plain text name of the emote
+        description: Text of the emote
         value: emojiAngry
       - name: emotes.#.id
-        type: number
-        description: Unique identifier for the emote
+        type: string
+        description: Unique identifier of the emote. Only for Kick emotes
         value: 1730753
+      - name: emotes.#.source
+        type: string
+        description: Service the emote is from. Only for third-party emotes
       - name: emotes.#.url
         type: string
         description: URL of the emote image
@@ -56,20 +59,19 @@ variables:
     value: 1
   - name: badge
     type: List
-    description: A C# accessible list of badges used in the chat message
+    description: The badges the user has, where `#` is the index, starting at `0`. Only the numbered variables below can be read
     children:
       - name: badge.#.id
         type: string
-        description: Plain text name of the badge
+        description: Identifier of the badge
         value: broadcaster
       - name: badge.#.name
         type: string
-        description: Unique identifier for the badge
+        description: Name of the badge
         value: Broadcaster
       - name: badge.#.info
         type: string
-        description: URL of the badge image
-        value: https://files.kick.com/badges/broadcaster
+        description: Additional information about the badge
   - name: rawInput
     type: string
     description: The message received in chat

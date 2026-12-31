@@ -10,10 +10,15 @@ parameters:
     type: Toggle
     default: false
     description: If checked will only get random users from the current present viewers. If count is bigger than the current amount of viewers it will only populate max the amount of viewers.
-  - name: Include Groups
-    type: Toggle
-    default: false
-    description: If checked will include groups in the random users. Select a group from the dropdown and press 'Add' to add it to the list. 
+  - name: Groups
+    type: Select
+    description: |
+      Select a group and click `Add` to add it to the list
+
+      - `Exclude`: users in the listed groups are not picked
+      - `Only Those Listed`: only users in the listed groups are picked
+
+      If the list is empty, groups are ignored
 variables:
   - name: randomUser#
     type: string
