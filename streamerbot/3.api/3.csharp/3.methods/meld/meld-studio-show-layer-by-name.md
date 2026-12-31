@@ -5,11 +5,11 @@ description: Shows the selected Meld Studio Layer by name
 parameters:
   - name: sceneName
     type: string
-    default: '"Gaming"'
+    value: '"Gaming"'
     description: Enter the Scene Name
   - name: layerName
     type: string
-    default: '"Alerts"'
+    value: '"Alerts"'
     description: Enter the Layer Name
   - name: connectionIdx
     type: number
