@@ -49,6 +49,10 @@ To add a new connection, :kbd{value="Right-Click"} anyhere in the panel area and
   ::
 ::
 
+::note
+Starting with Streamer.bot `1.1.0`, disconnecting from the context menu or from C# code no longer starts `Reconnect on Disconnect`. Connect again yourself when needed
+::
+
 ## Status Panel
 Selecting a connected Streamlabs instance in the left panel will reveal additional realtime information about that instance on the right panel:
 

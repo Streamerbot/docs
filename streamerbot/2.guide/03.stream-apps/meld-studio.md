@@ -98,6 +98,12 @@ Configuration options are outlined below:
   ::field{name="Connect" type=Action}
   Manually attempt to connect to the selected connection
   ::
+
+  ::field{name="Disconnect" type=Action}
+  Disconnect from the selected connection
+
+  Starting with Streamer.bot `1.1.0`, this no longer starts `Reconnect on Disconnect`. The same goes for disconnecting from C# code, connect again yourself when needed
+  ::
 ::
 
 ## Status Panel

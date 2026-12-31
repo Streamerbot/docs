@@ -106,6 +106,11 @@ Reconfigure all actions utilizing an OBS Studio connection to use the selected c
 #### `Connect`
 Manually attempt to connect to the selected connection
 
+#### `Disconnect`
+Disconnect from the selected connection
+
+Starting with Streamer.bot `1.1.0`, this no longer starts `Reconnect on Disconnect`. The same goes for disconnecting from C# code, connect again yourself when needed
+
 ## Status Panel
 Selecting a connected OBS instance in the left panel will reveal additional realtime information about that instance on the right panel.
 
