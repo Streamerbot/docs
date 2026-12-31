@@ -1,0 +1,2 @@
+name: messageId
+description: The ID of the chat message, such as the `messageId` variable of a chat trigger
