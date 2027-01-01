@@ -12,7 +12,7 @@ This is a starter pack for anyone wanting to get started using Streamer.bot. It 
 
 This package was built as a part of a raid train streamed live on Twitch, in celebration of Streamer.bot's 3rd birthday on August 24, 2024.
 
-::callout{title="YouTube Playlist" icon="i-simple-icons-youtube" color="red" to="https://www.youtube.com/playlist?list=PLkgvJ3pG_SXecWjdobzkTWcADFC8h3wkQ"}
+::callout{title="YouTube Playlist" icon="i-simple-icons-youtube" color="error" to="https://www.youtube.com/playlist?list=PLkgvJ3pG_SXecWjdobzkTWcADFC8h3wkQ"}
 You can view the full recordings of the original stream on **YouTube**!
 ::
 
@@ -265,7 +265,7 @@ For OSUPhoenix's Alerts (OBS Standard Alert), You will need to import the Genera
 For the Retro Game Alerts, these come with video files. Save the video files somewhere on your PC. I recommend adding a folder named "assets" into your OBS Studio folder for safe keeping. Next, import the "All Retro Game Alerts" json into OBS. It should install 4 scenes. For SNES, NES, and Genesis Scenes, find the [V] (name) Cart source and change each to the cooresponding video file you saved to your PC (i.e. NES to NES) to load the proper path. The ]I] YOUR LOGO HERE source, double click and change the image file to your logo.
 In Streamer.bot, enable the triggers you wish to use under each. If you want all randomly triggered by anything, enable all triggers under All Random. If you want your follower alert to be just the SNES Cart, enable only the follow only under the SNES cart. BE CAREFUL NOT TO DUPLICATE ENABLED TRIGGERS! If two actions have the same trigger enabled, it will not function properly. Make sure you double check when picking and choosing your triggers.
 
-::callout{icon="i-simple-icons-youtube" color=red to="https://youtu.be/zONhdQdUcZU"}
+::callout{icon="i-simple-icons-youtube" color=error to="https://youtu.be/zONhdQdUcZU"}
 **Retro Game Alerts Tutorial**
 ::
 
@@ -279,6 +279,6 @@ Add an image source in OBS Studio that points to where your QR Code image is sav
 To add this to a shoutout action, simply add a sub-action CORE>ACTIONS>RUN ACTION and select the QR Code Generator and place it at the beginning of your sub-actions.
 NOTE: This is currently set for shoutouts! This is due to "Twitch Add target info from input" that requires a name from your chat. If you are wanting to use this for alerts, you will need to double click, change source type from "From Input" to "User" to properly ensure the information is populating correctly. If done correctly, it should continue to change the QR Code when run.
 
-::callout{icon="i-simple-icons-youtube" color=red to="https://youtu.be/lu-X6t5H2PE"}
+::callout{icon="i-simple-icons-youtube" color=error to="https://youtu.be/lu-X6t5H2PE"}
 **QR Code Generator Tutorial**
 ::

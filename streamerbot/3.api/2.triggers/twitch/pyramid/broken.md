@@ -30,6 +30,6 @@ commonVariables:
   - TwitchUser
 ---
 
-::callout{color=amber icon=i-mdi-lightbulb}
+::callout{color=warning icon=i-mdi-lightbulb}
 The user variables are for the person who destroyed the pyramid.
 ::
