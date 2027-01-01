@@ -124,4 +124,7 @@ Selecting a connected Meld instance in the left panel will reveal additional rea
 ::
 
 ## Usage
-:api-reference-cards{path=meld-studio}
+
+:read-more{to="/api/sub-actions/meld-studio"}
+:read-more{to="/api/triggers/meld-studio"}
+:read-more{to="/api/csharp/methods/meld-studio"}

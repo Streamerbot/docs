@@ -12,4 +12,7 @@ Integrate Streamer.bot with [Elgato Wave Link](https://elgato.com){target=_blank
 :wip
 
 ## Usage
-:api-reference-cards{path="elgato/wave-link" manifestPath="Wave Link"}
+
+:read-more{to="/api/sub-actions/elgato/wave-link"}
+:read-more{to="/api/triggers/elgato/wave-link"}
+:read-more{to="/api/csharp/methods/elgato/wave-link"}

@@ -66,4 +66,4 @@ Shopify will now forward webhooks to Streamer.bot!
 
 ## Usage
 
-:api-reference-cards{path=integrations/shopify}
+:read-more{to="/api/triggers/integrations/shopify"}

@@ -92,7 +92,8 @@ Utilize IFTTT to trigger Streamer.bot actions from 3rd party services
 
 
 ## Usage
-:api-reference-cards{path=integrations/ifttt}
+
+:read-more{to="/api/sub-actions/integrations/ifttt"}
 
 ---
 

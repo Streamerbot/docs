@@ -66,4 +66,7 @@ Shows the status of current streaming and recording activity
 Lists all sources present on the currently selected scene
 
 ## Usage
-:api-reference-cards{path=streamlabs-desktop}
+
+:read-more{to="/api/sub-actions/streamlabs-desktop"}
+:read-more{to="/api/triggers/streamlabs-desktop"}
+:read-more{to="/api/csharp/methods/streamlabs-desktop"}

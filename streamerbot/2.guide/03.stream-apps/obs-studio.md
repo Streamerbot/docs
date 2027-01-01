@@ -127,4 +127,7 @@ Shows the status of the current streaming and recording activity
 Lists all sources present on the currently selected scene
 
 ## Usage
-:api-reference-cards{path=obs}
+
+:read-more{to="/api/sub-actions/obs-studio"}
+:read-more{to="/api/triggers/obs-studio"}
+:read-more{to="/api/csharp/methods/obs-studio"}

@@ -12,7 +12,9 @@ Integrate Streamer.bot with [Elgato Camera Hub](https://elgato.com){target=_blan
 :wip
 
 ## Usage
-:api-reference-cards{path="elgato/camera-hub" manifestPath="Camera Hub"}
+
+:read-more{to="/api/sub-actions/elgato/camera-hub"}
+:read-more{to="/api/triggers/elgato/camera-hub"}
 
 ## Device Support
 :elgato-support-table

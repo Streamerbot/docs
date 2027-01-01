@@ -46,4 +46,5 @@ Navigate to **Stream Apps > PolyPop**
 
 
 ## Usage
-:api-reference-cards{path=polypop}
+
+:read-more{to="/api/sub-actions/polypop"}
