@@ -1,8 +1,9 @@
-# End Guest Star Session
-End a guest star session.
+---
+title: End Guest Star Session
+description: End a guest star session.
+csharpMethods:
+  - TwitchEndGuestStarSession
+---
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchEndGuestStarSession}

@@ -1,5 +1,9 @@
-# Subscriber Only
-Turn subscriber only on or off
+---
+title: Subscriber Only
+description: Turn subscriber only on or off
+csharpMethods:
+  - TwitchSubscriberOnly
+---
 
 ## Parameters
 ### `State`
@@ -10,6 +14,3 @@ Turn subscriber only on or off
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchSubscriberOnly}

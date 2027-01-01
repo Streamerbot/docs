@@ -1,5 +1,9 @@
-# Remove Moderator
-Remove a moderator from your Twitch channel.
+---
+title: Remove Moderator
+description: Remove a moderator from your Twitch channel.
+csharpMethods:
+  - TwitchRemoveModerator
+---
 
 ## Parameters
 ### `Source Type`
@@ -13,6 +17,3 @@ If you selected `Variable` as your `Source Type`, enter the name of the variable
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchRemoveModerator}

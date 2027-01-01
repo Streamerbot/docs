@@ -1,5 +1,11 @@
-# Set Group Enabled State
-Enable or disable all channel point rewards from a group.
+---
+title: Set Group Enabled State
+description: Enable or disable all channel point rewards from a group.
+csharpMethods:
+  - TwitchRewardGroupEnable
+  - TwitchRewardGroupDisable
+  - TwitchRewardGroupToggleEnable
+---
 
 ## Parameters
 ### `Group`
@@ -12,8 +18,3 @@ Fill in the group of channel points.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchRewardGroupEnable}
-:csharp-method{name=TwitchRewardGroupDisable}
-:csharp-method{name=TwitchRewardGroupToggleEnable}

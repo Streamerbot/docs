@@ -1,8 +1,9 @@
-# Create Guest Star Session
-Create a guest star session.
+---
+title: Create Guest Star Session
+description: Create a guest star session.
+csharpMethods:
+  - TwitchCreateGuestStarSession
+---
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchCreateGuestStarSession}

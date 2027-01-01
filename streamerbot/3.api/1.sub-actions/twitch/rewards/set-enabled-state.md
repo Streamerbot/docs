@@ -1,5 +1,10 @@
-# Set Enabled State
-Enable or disable a channel point reward.
+---
+title: Set Enabled State
+description: Enable or disable a channel point reward.
+csharpMethods:
+  - EnableReward
+  - DisableReward
+---
 
 ## Parameters
 ### `Reward`
@@ -14,7 +19,3 @@ Select the reward.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=EnableReward}
-:csharp-method{name=DisableReward}

@@ -1,5 +1,9 @@
-# Reset Reward Counter
-Reset the reward counter.
+---
+title: Reset Reward Counter
+description: Reset the reward counter.
+csharpMethods:
+  - TwitchResetRewardCounter
+---
 
 ## Parameters
 ### `Reward`
@@ -9,6 +13,3 @@ Select the reward.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchResetRewardCounter}

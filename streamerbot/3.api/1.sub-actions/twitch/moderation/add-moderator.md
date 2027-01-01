@@ -1,5 +1,9 @@
-# Add Moderator
-Add a moderator to your Twitch channel.
+---
+title: Add Moderator
+description: Add a moderator to your Twitch channel.
+csharpMethods:
+  - TwitchAddModerator
+---
 
 ## Parameters
 ### `Source Type`
@@ -13,6 +17,3 @@ If you selected `Variable` as your `Source Type`, enter the name of the variable
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchAddModerator}

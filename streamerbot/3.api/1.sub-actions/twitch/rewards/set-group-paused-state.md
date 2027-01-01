@@ -1,5 +1,11 @@
-# Set Group Paused State
-Pause or unpause all channel point rewards in a group.
+---
+title: Set Group Paused State
+description: Pause or unpause all channel point rewards in a group.
+csharpMethods:
+  - TwitchRewardGroupPause
+  - TwitchRewardGroupUnPause
+  - TwitchRewardGroupTogglePause
+---
 
 ## Parameters
 ### `Group`
@@ -12,8 +18,3 @@ Fill in the group of channel points.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchRewardGroupPause}
-:csharp-method{name=TwitchRewardGroupUnPause}
-:csharp-method{name=TwitchRewardGroupTogglePause}

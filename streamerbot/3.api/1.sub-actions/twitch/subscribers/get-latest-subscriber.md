@@ -1,5 +1,7 @@
-# Get Latest Subscriber
-Get the latest subscriber on your channel.
+---
+title: Get Latest Subscriber
+description: Get the latest subscriber on your channel.
+---
 
 ## Variables
 Name | Description
@@ -10,6 +12,3 @@ Name | Description
 `latestSubscriber.tier` | The latest subscriber's tier e.g. `Tier1`
 `latestSubscriber.planName` | The latest subscriber's plan name e.g. `Channel Subscription (<broadcaster>)`
 `latestSubscriber.isGift` | Boolean value indicating if this sub was gifted `True`/`False`
-
-## C# Usage
-:csharp-method

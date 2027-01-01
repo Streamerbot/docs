@@ -1,6 +1,9 @@
 ---
 title: Generic Event
 description: Send a Generic MIDI message to your MIDI device
+csharpMethods:
+  - MidiSendRaw
+  - MidiSendRawByName
 ---
 
 ::read-more{to="https://midi.org/summary-of-midi-1-0-messages"}
@@ -26,9 +29,8 @@ Select the MIDI event type:
 
 ### `Channel`
 Select a MIDI channel
-::list
+
 - *Optional* - Leave blank to broadcast to all channels
-::
 
 ### `Data1`
 Enter a custom value for `Data1` (MIDI Byte 2), or use the `Learn From` option to auto-fill values from your device
@@ -38,6 +40,3 @@ Enter a custom value for `Data2` (MIDI Byte 3), or use the `Learn From` option t
 
 ### `Ignore NoteOff`
 Ignore `NoteOff` events, useful for devices which send both `NoteOn` and `NoteOff` simultaneously
-
-## C# Usage
-:csharp-method

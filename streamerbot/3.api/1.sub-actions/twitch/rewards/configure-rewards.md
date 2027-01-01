@@ -1,5 +1,7 @@
-# Configure Rewards
-Enable, disable and pause multiple rewards.
+---
+title: Configure Rewards
+description: Enable, disable and pause multiple rewards.
+---
 
 ## Parameters
 ### `Disable not configured rewards`
@@ -19,6 +21,3 @@ Checking this box will make any reward in the `Not Configured` group disabled at
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method

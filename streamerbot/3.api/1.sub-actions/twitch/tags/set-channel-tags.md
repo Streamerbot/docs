@@ -1,5 +1,9 @@
-# Set Channel Tags
-Set the tags on your channel.
+---
+title: Set Channel Tags
+description: Set the tags on your channel.
+csharpMethods:
+  - TwitchSetChannelTags
+---
 
 ## Parameters
 ### `Tags`
@@ -10,6 +14,3 @@ Enter all the new tags
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchSetChannelTags}

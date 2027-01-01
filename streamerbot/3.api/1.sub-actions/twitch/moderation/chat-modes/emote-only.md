@@ -1,5 +1,9 @@
-# Emote Only
-Turn emote only on or off
+---
+title: Emote Only
+description: Turn emote only on or off
+csharpMethods:
+  - TwitchEmoteOnly
+---
 
 ## Parameters
 ### `State`
@@ -10,6 +14,3 @@ Turn emote only on or off
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchEmoteOnly}

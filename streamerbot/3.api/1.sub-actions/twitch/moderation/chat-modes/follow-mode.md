@@ -1,5 +1,9 @@
-# Follow Mode
-Turn follow mode on or off
+---
+title: Follow Mode
+description: Turn follow mode on or off
+csharpMethods:
+  - TwitchFollowMode
+---
 
 ## Parameters
 ### `State`
@@ -16,6 +20,3 @@ The duration of the follow mode
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchFollowMode}

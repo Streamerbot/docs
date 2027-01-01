@@ -1,5 +1,9 @@
-# Update Guest Star Slot Settings
-Update the guest star slot settings.
+---
+title: Update Guest Star Slot Settings
+description: Update the guest star slot settings.
+csharpMethods:
+  - TwitchUpdateGuestStarSlotSettings
+---
 
 ## Parameters
 ### `Slot`
@@ -34,6 +38,3 @@ Change the volume of this slot
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchUpdateGuestStarSlotSettings}

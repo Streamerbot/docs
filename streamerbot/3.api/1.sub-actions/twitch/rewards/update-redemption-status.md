@@ -1,7 +1,12 @@
-# Update Redemption Status
-Set a reward redemption as fulfilled or canceled.
+---
+title: Update Redemption Status
+description: Set a reward redemption as fulfilled or canceled.
+csharpMethods:
+  - TwitchRedemptionFulfill
+  - TwitchRedemptionCancel
+---
 
-::read-more{color=green}
+::read-more{color=success}
 A redeem must be originally created by Streamer.bot for this sub-action to work.
 ::
 
@@ -12,7 +17,3 @@ A redeem must be originally created by Streamer.bot for this sub-action to work.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchRedemptionFulfill}
-:csharp-method{name=TwitchRedemptionCancel}

@@ -79,6 +79,3 @@ variables:
     description: Amount of seconds followed (rest from minutes)
     value: 11
 ---
-
-## C# Usage
-:csharp-method

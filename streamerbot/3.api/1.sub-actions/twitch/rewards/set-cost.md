@@ -1,5 +1,9 @@
-# Set Cost
-Change the cost of a channel point reward.
+---
+title: Set Cost
+description: Change the cost of a channel point reward.
+csharpMethods:
+  - UpdateRewardCost
+---
 
 ## Parameters
 ### `Reward`
@@ -24,6 +28,3 @@ The operator works like this: `{OLD VALUE} {OPERATOR} {VALUE OF THE COST INPUT}`
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=UpdateRewardCost}

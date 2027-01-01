@@ -1,5 +1,10 @@
-# Set Paused State
-Toggle the paused state of a channel point reward.
+---
+title: Set Paused State
+description: Toggle the paused state of a channel point reward.
+csharpMethods:
+  - PauseReward
+  - UnPauseReward
+---
 
 ## Parameters
 ### `Reward`
@@ -14,7 +19,3 @@ Select the reward.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=PauseReward}
-:csharp-method{name=UnPauseReward}

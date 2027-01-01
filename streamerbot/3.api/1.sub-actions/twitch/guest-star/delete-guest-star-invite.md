@@ -1,5 +1,9 @@
-# Delete Guest Star Invite
-Delete an invite for a guest star.
+---
+title: Delete Guest Star Invite
+description: Delete an invite for a guest star.
+csharpMethods:
+  - TwitchDeleteGuestStarInvite
+---
 
 ## Parameters
 ### `User Login`
@@ -7,6 +11,3 @@ The user's login name.
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchDeleteGuestStarInvite}

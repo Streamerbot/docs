@@ -1,5 +1,7 @@
-# Get Shield Mode Status
-Get your shield mode status
+---
+title: Get Shield Mode Status
+description: Get your shield mode status
+---
 
 ## Variables
 :variables-description
@@ -11,6 +13,3 @@ Name | Description
 `moderatorId` | The moderator's user id
 `moderatorName` | The moderator's display name
 `moderatorLogin` | The moderator's login name
-
-## C# Usage
-:csharp-method

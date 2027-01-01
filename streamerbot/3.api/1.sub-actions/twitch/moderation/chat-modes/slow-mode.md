@@ -1,5 +1,9 @@
-# Slow Mode
-Turn slow mode on or off
+---
+title: Slow Mode
+description: Turn slow mode on or off
+csharpMethods:
+  - TwitchSlowMode
+---
 
 ## Parameters
 ### `State`
@@ -16,6 +20,3 @@ The duration of the slow mode
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchSlowMode}

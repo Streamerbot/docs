@@ -1,5 +1,9 @@
-# Get Guest Star Session
-Get the guest star session.
+---
+title: Get Guest Star Session
+description: Get the guest star session.
+csharpMethods:
+  - TwitchGetGuestStarSession
+---
 
 ## Variables
 :variables-description
@@ -7,6 +11,3 @@ Get the guest star session.
 ::wip
 Add variables here
 ::
-
-## C# Usage
-:csharp-method{name=TwitchGetGuestStarSession}

@@ -1,8 +1,9 @@
-# Clear Channel Tags
-Clear the tags from your channel.
+---
+title: Clear Channel Tags
+description: Clear the tags from your channel.
+csharpMethods:
+  - TwitchClearChannelTags
+---
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchClearChannelTags}

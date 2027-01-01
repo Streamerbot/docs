@@ -1,5 +1,9 @@
-# Update Channel Guest Star Settings
-Update the channel guest star settings.
+---
+title: Update Channel Guest Star Settings
+description: Update the channel guest star settings.
+csharpMethods:
+  - TwitchUpdateChannelGuestStarSettings
+---
 
 ## Parameters
 ### `Moderator Send Live Enabled`
@@ -32,6 +36,3 @@ If browser sources should regenerate
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchUpdateChannelGuestStarSettings}

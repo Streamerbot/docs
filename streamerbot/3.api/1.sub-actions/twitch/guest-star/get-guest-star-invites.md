@@ -1,5 +1,9 @@
-# Get Guest Star Invites
-Get the guest star invites.
+---
+title: Get Guest Star Invites
+description: Get the guest star invites.
+csharpMethods:
+  - TwitchGetGuestStarInvites
+---
 
 ## Variables
 :variables-description
@@ -7,6 +11,3 @@ Get the guest star invites.
 ::wip
 Add variables here
 ::
-
-## C# Usage
-:csharp-method{name=TwitchGetGuestStarInvites}

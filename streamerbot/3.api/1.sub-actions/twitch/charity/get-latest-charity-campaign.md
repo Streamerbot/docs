@@ -1,5 +1,7 @@
-# Get Latest Charity Campaign
-Fetches your latest Twitch Charity campaign and adds the information as variables
+---
+title: Get Latest Charity Campaign
+description: Fetches your latest Twitch Charity campaign and adds the information as variables
+---
 
 ## Variables
 :variables-description
@@ -13,6 +15,3 @@ Name | Description | Example
 `charity.websiteUrl` | The website to the charity you are supporting.
 `currentAmount` | How much you have raised so far, in cents | `4200`
 `targetAmount` | Your campaign's target amount, in cents | `5000`
-
-## C# Usage
-:csharp-method

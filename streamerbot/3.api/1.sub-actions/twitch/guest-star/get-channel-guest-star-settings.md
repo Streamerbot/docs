@@ -1,5 +1,9 @@
-# Get Channel Guest Star Settings
-Get the channel guest star settings.
+---
+title: Get Channel Guest Star Settings
+description: Get the channel guest star settings.
+csharpMethods:
+  - TwitchGetChannelGuestStarSettings
+---
 
 ## Variables
 :variables-description
@@ -7,6 +11,3 @@ Get the channel guest star settings.
 ::wip
 Add variables here
 ::
-
-## C# Usage
-:csharp-method{name=TwitchGetChannelGuestStarSettings}

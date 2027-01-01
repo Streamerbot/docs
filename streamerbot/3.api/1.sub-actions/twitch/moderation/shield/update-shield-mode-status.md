@@ -1,5 +1,10 @@
-# Update Shield Mode Status
-Update the shield mode status on your channel.
+---
+title: Update Shield Mode Status
+description: Update the shield mode status on your channel.
+csharpMethods:
+  - TwitchShieldModeOn
+  - TwitchShieldModeOff
+---
 
 ## Parameters
 ### State
@@ -11,6 +16,3 @@ Select which state you want to update shield mode
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method

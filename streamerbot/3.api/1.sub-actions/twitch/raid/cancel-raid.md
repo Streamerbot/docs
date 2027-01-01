@@ -1,8 +1,9 @@
-# Cancel Raid
-Cancel the current raid.
+---
+title: Cancel Raid
+description: Cancel the current raid.
+csharpMethods:
+  - TwitchCancelRaid
+---
 
 ## Variables
 :variables-description{empty}
-
-## C# Usage
-:csharp-method{name=TwitchCancelRaid}
